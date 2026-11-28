@@ -1,0 +1,9 @@
+
+ Planteamiento: Herramientas para el proceso de cracking y la importancia de 
+ los depompiladores en la ingeniería inversa de software, como se hacia de
+ manera tradicional y que será si automatizamos con IA.
+ 
+ Adjunto link del informe de investigacion (Planteamiento).
+
+  Link: https://docs.google.com/document/d/119-XuQS6Jf5O0HuXQ5ARk_SDXvUszs2-aj7ILsENM1U/edit?tab=t.0
+
